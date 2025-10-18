@@ -1,0 +1,284 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+
+    /* Neutral palette (Radix-inspired Slate) */
+    --color-gray-1: #111113;
+    --color-gray-2: #18191d;
+    --color-gray-3: #202127;
+    --color-gray-4: #272930;
+    --color-gray-5: #2f3139;
+    --color-gray-6: #3a3c45;
+    --color-gray-7: #474a54;
+    --color-gray-8: #5a5e6a;
+    --color-gray-9: #6a6f7d;
+    --color-gray-10: #7c8190;
+    --color-gray-11: #c1c5d6;
+    --color-gray-12: #eef0ff;
+
+    /* Indigo accent (Radix-inspired) */
+    --color-indigo-1: #0d0f1f;
+    --color-indigo-2: #12142c;
+    --color-indigo-3: #171a40;
+    --color-indigo-4: #1a214f;
+    --color-indigo-5: #1f295f;
+    --color-indigo-6: #273372;
+    --color-indigo-7: #313f8d;
+    --color-indigo-8: #3f4db0;
+    --color-indigo-9: #5560ff;
+    --color-indigo-10: #5d68ff;
+    --color-indigo-11: #aeb7ff;
+    --color-indigo-12: #e0e4ff;
+
+    /* Supporting palettes */
+    --color-cyan-9: #2bd9ff;
+    --color-cyan-10: #45e0ff;
+    --color-cyan-11: #a8f3ff;
+    --color-cyan-12: #e6fbff;
+
+    --color-green-9: #2fbf74;
+    --color-green-10: #3bcc82;
+    --color-green-11: #8ae9b7;
+    --color-green-12: #dcfce9;
+
+    --color-amber-9: #f6a800;
+    --color-amber-10: #ffb224;
+    --color-amber-11: #ffd382;
+    --color-amber-12: #fff4d5;
+
+    --color-red-9: #ff5d5d;
+    --color-red-10: #ff7070;
+    --color-red-11: #ffb4b4;
+    --color-red-12: #ffe5e5;
+
+    --color-sky-9: #3aa9ff;
+    --color-sky-10: #4bb4ff;
+    --color-sky-11: #a5d8ff;
+    --color-sky-12: #e8f5ff;
+
+    /* Token aliases */
+    --color-canvas: var(--color-gray-1);
+    --color-surface: var(--color-gray-2);
+    --color-surface-raised: var(--color-gray-3);
+    --color-surface-elevated: var(--color-gray-4);
+    --color-overlay: rgba(0, 0, 0, 0.65);
+    --color-border: var(--color-gray-6);
+    --color-divider: rgba(255, 255, 255, 0.08);
+
+    --color-text: var(--color-gray-12);
+    --color-text-strong: #ffffff;
+    --color-text-subtle: var(--color-gray-11);
+    --color-text-muted: var(--color-gray-9);
+    --color-text-inverted: var(--color-gray-1);
+    --color-text-disabled: rgba(255, 255, 255, 0.38);
+
+    --color-primary: var(--color-indigo-9);
+    --color-primary-hover: var(--color-indigo-10);
+    --color-primary-active: var(--color-indigo-11);
+    --color-primary-border: rgba(164, 173, 255, 0.4);
+    --color-on-primary: #f6f8ff;
+
+    --color-secondary: var(--color-gray-5);
+    --color-secondary-hover: var(--color-gray-6);
+    --color-on-secondary: var(--color-gray-12);
+
+    --color-accent: var(--color-cyan-9);
+    --color-accent-hover: var(--color-cyan-10);
+    --color-on-accent: #04121a;
+
+    --color-success: var(--color-green-9);
+    --color-success-hover: var(--color-green-10);
+    --color-on-success: #041c10;
+
+    --color-warning: var(--color-amber-9);
+    --color-warning-hover: var(--color-amber-10);
+    --color-on-warning: #1f1400;
+
+    --color-danger: var(--color-red-9);
+    --color-danger-hover: var(--color-red-10);
+    --color-on-danger: #2b0505;
+
+    --color-info: var(--color-sky-9);
+    --color-info-hover: var(--color-sky-10);
+    --color-on-info: #03101f;
+
+    /* Typography scale */
+    --font-sans: 'Inter Variable', 'Inter', 'system-ui', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-display: 'General Sans', 'Inter Variable', 'Inter', 'system-ui', sans-serif;
+    --font-mono: 'JetBrains Mono', 'Fira Code', 'ui-monospace', monospace;
+
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-md: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.25rem;
+    --font-size-2xl: 1.5rem;
+    --font-size-3xl: 1.875rem;
+    --font-size-4xl: 2.25rem;
+    --font-size-5xl: 3rem;
+    --font-size-6xl: 3.75rem;
+
+    --line-height-xs: 1.25;
+    --line-height-sm: 1.35;
+    --line-height-md: 1.5;
+    --line-height-lg: 1.5;
+    --line-height-xl: 1.45;
+    --line-height-2xl: 1.4;
+    --line-height-3xl: 1.3;
+    --line-height-4xl: 1.2;
+    --line-height-5xl: 1.15;
+    --line-height-6xl: 1.1;
+
+    /* Spacing scale */
+    --space-0: 0px;
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+    --space-7: 2.5rem;
+    --space-8: 3rem;
+    --space-9: 4rem;
+    --space-10: 6rem;
+
+    /* Component-level tokens */
+    --component-button-font-weight: var(--font-weight-semibold);
+    --component-button-border-radius: var(--radius-md);
+    --component-button-gap: var(--space-2);
+    --component-button-padding-x-sm: var(--space-4);
+    --component-button-padding-x-md: var(--space-5);
+    --component-button-padding-x-lg: var(--space-6);
+    --component-button-padding-y-sm: calc(var(--space-2) + 0.125rem);
+    --component-button-padding-y-md: calc(var(--space-2) + 0.25rem);
+    --component-button-padding-y-lg: calc(var(--space-2) + 0.375rem);
+    --component-button-height-sm: 2.25rem;
+    --component-button-height-md: 2.75rem;
+    --component-button-height-lg: 3.25rem;
+    --component-button-primary-bg: var(--color-primary);
+    --component-button-primary-bg-hover: var(--color-primary-hover);
+    --component-button-primary-text: var(--color-on-primary);
+    --component-button-secondary-bg: var(--color-secondary);
+    --component-button-secondary-bg-hover: var(--color-secondary-hover);
+    --component-button-secondary-text: var(--color-text);
+    --component-button-secondary-border: rgba(255, 255, 255, 0.08);
+    --component-button-ghost-text: var(--color-text-muted);
+    --component-button-ghost-text-hover: var(--color-text);
+    --component-button-destructive-bg: var(--color-danger);
+    --component-button-destructive-bg-hover: var(--color-danger-hover);
+    --component-button-destructive-text: var(--color-on-danger);
+
+    --component-link-underline-size: 1px;
+    --component-link-underline-offset: 0.2em;
+    --component-link-color: var(--color-primary);
+    --component-link-color-hover: var(--color-primary-hover);
+    --component-link-color-subtle: var(--color-text-muted);
+    --component-link-color-contrast: var(--color-accent);
+
+    --component-heading-letter-spacing-tight: -0.015em;
+    --component-heading-letter-spacing-wide: 0.08em;
+
+    --component-text-max-width: 68ch;
+
+    --component-card-background: var(--color-surface-raised);
+    --component-card-border-color: var(--color-border);
+    --component-card-border-radius: var(--radius-lg);
+    --component-card-padding: var(--space-6);
+    --component-card-gap: var(--space-4);
+    --component-card-shadow: var(--shadow-lg);
+
+    --component-container-max-width: var(--container-width-lg);
+
+    --component-section-gap: var(--space-6);
+    --component-section-padding-y-sm: var(--space-6);
+    --component-section-padding-y-md: var(--space-8);
+    --component-section-padding-y-lg: var(--space-10);
+    --component-section-background: var(--color-surface);
+    --component-section-background-muted: var(--color-surface-raised);
+    --component-section-background-contrast: radial-gradient(circle at top, rgba(85, 96, 255, 0.16), rgba(17, 17, 19, 0.85));
+
+    --component-icon-size-xs: 0.875rem;
+    --component-icon-size-sm: 1rem;
+    --component-icon-size-md: 1.25rem;
+    --component-icon-size-lg: 1.5rem;
+    --component-icon-size-xl: 1.75rem;
+
+    --focus-ring-color: rgba(120, 139, 255, 0.6);
+    --focus-ring-offset: 2px;
+
+    --radius-xs: 0.25rem;
+    --radius-sm: 0.375rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+    --radius-xl: 1rem;
+    --radius-2xl: 1.5rem;
+
+    --shadow-sm: 0 1px 2px rgba(10, 10, 32, 0.5);
+    --shadow-md: 0 6px 18px rgba(15, 18, 46, 0.35);
+    --shadow-lg: 0 16px 36px rgba(12, 16, 40, 0.45);
+    --shadow-xl: 0 30px 60px rgba(12, 16, 40, 0.55);
+
+    --transition-duration: 160ms;
+    --transition-duration-fast: 120ms;
+    --transition-duration-slow: 240ms;
+    --transition-easing: cubic-bezier(0.2, 0, 0, 1);
+
+    --container-width-sm: 40rem;
+    --container-width-md: 56rem;
+    --container-width-lg: 70rem;
+    --container-width-xl: 88rem;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-canvas);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-md);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+
+  a {
+    color: inherit;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+    color: inherit;
+  }
+
+  button {
+    background: none;
+    border: none;
+  }
+}
