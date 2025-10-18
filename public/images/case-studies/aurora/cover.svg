@@ -1,0 +1,20 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="auroraGradient" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" />
+      <stop offset="0.5" stop-color="#6366F1" />
+      <stop offset="1" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" rx="48" fill="url(#auroraGradient)" />
+  <g opacity="0.35">
+    <circle cx="240" cy="220" r="180" fill="#F8FAFC" />
+    <circle cx="1400" cy="720" r="220" fill="#F8FAFC" />
+  </g>
+  <text x="120" y="320" font-family="Inter, sans-serif" font-size="120" font-weight="700" fill="#0F172A" opacity="0.85">
+    Aurora Grid Platform
+  </text>
+  <text x="120" y="420" font-family="Inter, sans-serif" font-size="48" fill="#0F172A" opacity="0.65">
+    Modular storytelling for energy operations teams
+  </text>
+</svg>

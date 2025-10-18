@@ -1,0 +1,10 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="32" fill="#0B1120" />
+  <rect x="120" y="160" width="960" height="600" rx="28" fill="#111C2F" />
+  <rect x="180" y="220" width="360" height="160" rx="24" fill="#22D3EE" opacity="0.7" />
+  <rect x="580" y="220" width="360" height="160" rx="24" fill="#F59E0B" opacity="0.6" />
+  <rect x="180" y="420" width="760" height="120" rx="24" fill="#1F2937" />
+  <rect x="180" y="560" width="760" height="120" rx="24" fill="#1F2937" opacity="0.7" />
+  <text x="200" y="500" font-family="Inter, sans-serif" font-size="44" fill="#E2E8F0">Narrative insights summarise overnight changes</text>
+  <text x="200" y="640" font-family="Inter, sans-serif" font-size="44" fill="#E2E8F0">Action list assigns owners with next steps</text>
+</svg>
