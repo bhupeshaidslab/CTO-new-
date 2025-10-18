@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Polished UI Starter — micro-interactions, consistent copy, and docs." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0ea5e9" />
+    <link rel="preload" href="assets/logo.svg" as="image" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/main.css" />
+    <title>Polished UI Starter</title>
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Polished UI Starter home">
+          <img src="assets/logo.svg" alt="Logo" width="32" height="32" />
+          <span class="brand-name">Polished UI</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a class="nav-link" href="#features">Features</a>
+          <a class="nav-link" href="#faq">FAQ</a>
+          <a class="nav-link" href="#docs">Docs</a>
+        </nav>
+        <div class="actions">
+          <button class="btn btn-ghost" id="theme-toggle" aria-pressed="false" aria-label="Toggle theme">Theme</button>
+          <a class="btn" href="#get-started" data-ripple>Get Started</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="hero section">
+        <div class="container grid-2">
+          <div class="stack gap-3 reveal">
+            <h1>Delightful micro‑interactions, strong defaults.</h1>
+            <p class="lead">Use this starter to polish your product’s look and feel while keeping performance and accessibility top of mind.</p>
+            <div class="stack-row gap-2">
+              <a class="btn" href="#get-started" data-ripple>Get Started</a>
+              <a class="btn btn-ghost" href="#docs" data-ripple>Read the Docs</a>
+            </div>
+          </div>
+          <div class="illustration reveal">
+            <img src="assets/hero.svg" alt="Abstract shapes illustrating motion and polish" loading="lazy" width="560" height="360" />
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Features</h2>
+          <div class="cards">
+            <article class="card reveal">
+              <h3>Thoughtful motion</h3>
+              <p>Subtle transitions, ripple feedback, and scroll‑reveal that respects reduced motion preferences.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Performance‑minded</h3>
+              <p>Defer non‑critical JS and lazy‑load imagery. Clean, fast static output deploys anywhere.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Accessible by default</h3>
+              <p>Visible focus states, semantic HTML, and keyboard‑friendly controls.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="docs" class="section alt">
+        <div class="container">
+          <h2 class="section-title reveal">Documentation</h2>
+          <p class="reveal">See the README for setup, build, and deployment instructions. Replace the placeholder copy and assets in <code>/assets</code> with your brand.</p>
+          <details class="reveal">
+            <summary>What’s included?</summary>
+            <ul>
+              <li>CSS variables for easy theming</li>
+              <li>Dark/light theme toggle</li>
+              <li>Header shrink on scroll</li>
+              <li>Button ripple effect</li>
+              <li>Scroll‑reveal animations</li>
+            </ul>
+          </details>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">FAQ</h2>
+          <div class="faq-list">
+            <details class="reveal">
+              <summary>How do I replace the assets?</summary>
+              <p>Swap the files in <code>/assets</code> and update references in HTML/CSS. Keep filenames for a zero‑config swap or adjust paths as needed.</p>
+            </details>
+            <details class="reveal">
+              <summary>How do I change the colors and spacing?</summary>
+              <p>Edit CSS variables in <code>assets/main.css</code>. The entire theme is driven by variables for easy customization.</p>
+            </details>
+            <details class="reveal">
+              <summary>Does this support reduced motion?</summary>
+              <p>Yes. Animations are minimized when the user enables reduced motion at the OS level.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="get-started" class="section cta">
+        <div class="container stack gap-2 center reveal">
+          <h2>Ready to ship</h2>
+          <p>Start with polished micro‑interactions and focus on your core product.</p>
+          <a class="btn" href="#top" data-ripple>Back to top</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Polished UI Starter</p>
+        <a href="#top" class="nav-link">Back to top</a>
+      </div>
+    </footer>
+
+    <script defer src="assets/main.js"></script>
+  </body>
+</html>
