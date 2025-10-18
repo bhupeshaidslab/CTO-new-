@@ -1,0 +1,19 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="900" rx="40" fill="#0F172A" />
+  <rect x="80" y="120" width="1240" height="140" rx="24" fill="#1F2937" />
+  <rect x="120" y="160" width="360" height="60" rx="16" fill="#22D3EE" opacity="0.7" />
+  <rect x="520" y="160" width="640" height="60" rx="16" fill="#334155" />
+  <rect x="80" y="320" width="1240" height="460" rx="24" fill="#111827" />
+  <rect x="120" y="360" width="560" height="180" rx="20" fill="#1F2937" />
+  <rect x="720" y="360" width="520" height="180" rx="20" fill="#1F2937" />
+  <rect x="120" y="580" width="1120" height="160" rx="20" fill="#1F2937" />
+  <text x="140" y="430" font-family="Inter, sans-serif" font-size="48" fill="#E2E8F0" opacity="0.9">
+    Realtime throughput
+  </text>
+  <text x="740" y="430" font-family="Inter, sans-serif" font-size="48" fill="#E2E8F0" opacity="0.9">
+    Forecast variance
+  </text>
+  <text x="140" y="660" font-family="Inter, sans-serif" font-size="48" fill="#E2E8F0" opacity="0.9">
+    Incident log
+  </text>
+</svg>

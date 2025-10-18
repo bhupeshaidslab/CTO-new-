@@ -1,0 +1,14 @@
+"use client";
+
+import { useMDXComponent } from "next-contentlayer/hooks";
+import { mdxComponents } from "./mdx-components";
+
+interface MDXContentProps {
+  code: string;
+}
+
+export const MDXContent = ({ code }: MDXContentProps) => {
+  const Component = useMDXComponent(code);
+
+  return <Component components={mdxComponents} />;
+};

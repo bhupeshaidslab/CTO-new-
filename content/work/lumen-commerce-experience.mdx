@@ -1,0 +1,85 @@
+---
+title: "Lumen Commerce Experience"
+excerpt: "Built a composable e-commerce stack with personalised story moments and optimised media across channels."
+publishedAt: "2023-11-02"
+client: "Lumen"
+services:
+  - Experience Strategy
+  - Frontend Engineering
+  - Content Architecture
+industries:
+  - Retail
+  - E-commerce
+coverImage:
+  src: "/images/case-studies/lumen/cover.svg"
+  alt: "Lumen storefront homepage"
+  width: 1600
+  height: 900
+heroVideo: "https://cdn.videos.cto.new/lumen-teaser.mp4"
+metrics:
+  - label: "Conversion uplift"
+    value: "22%"
+  - label: "Publishing velocity"
+    value: "5x"
+  - label: "Asset weight drop"
+    value: "-47%"
+gallery:
+  - src: "/images/case-studies/lumen/story.svg"
+    alt: "Story-driven product detail template"
+    width: 1400
+    height: 900
+  - src: "/images/case-studies/lumen/modular.svg"
+    alt: "Composable content modules"
+    width: 1200
+    height: 900
+seo:
+  title: "Lumen Commerce Experience Case Study"
+  description: "The personalised commerce rebuild that helped Lumen's digital team move faster with Contentlayer-driven storytelling."
+---
+
+## Mapping a new publishing engine
+
+Lumen's marketing team managed a labyrinth of duplicated templates, each hard-coded for single campaigns. Launching a new story meant filing engineering tickets, copying markup, and waiting weeks. Our goal was to give the team a composable system so that narratives could be assembled in hours.
+
+We prototyped a content architecture anchored by Contentlayer. Authoring teams write MDX that drops directly into the product experience. They can embed media, metrics, and contextual calls-to-action without ever touching the codebase.
+
+<Callout>
+By investing in MDX-driven storytelling, Lumen's marketers now ship personalised campaigns the same day the brief is approved.
+</Callout>
+
+## Engineering the experience layer
+
+We chose Next.js for hybrid rendering and edge-friendly performance. Contentlayer generates typed data for each story, while custom MDX components translate content into vetted, accessible UI. We set strict budgets for media and optimised Next/Image usage to keep pages light across devices.
+
+<MediaImage
+  src="/images/case-studies/lumen/stack.svg"
+  alt="Architecture diagram showing Contentlayer, Next.js, and a composable CMS"
+  width={1400}
+  height={900}
+  caption="The final stack keeps authors in MDX while exposing typed data to the frontend."
+/>
+
+## Personalising without the overhead
+
+Personalisation historically meant per-user builds. Instead, we authored experience rules in MDX and evaluated them at the edge. Customers receive the appropriate content variant without hitting a giant bundle.
+
+<MediaGallery
+  items={[
+    {
+      src: "/images/case-studies/lumen/variants.svg",
+      alt: "Variant modules showing personalised hero blocks",
+      width: 1200,
+      height: 900,
+      caption: "Variants authored directly in MDX and compiled into typed data"
+    },
+    {
+      src: "/images/case-studies/lumen/mobile.svg",
+      alt: "Responsive mobile layouts for Lumen campaigns",
+      width: 900,
+      height: 1600,
+      caption: "Optimised media ensures parity between mobile and desktop experiences"
+    }
+  ]}
+/>
+
+With the new stack, Lumen's marketing and engineering teams iterate in a shared language. Content is source-controlled, reviewable, and instantly previewable. The best part? Customers now meet shoppable stories that feel tailored without sacrificing speed.
