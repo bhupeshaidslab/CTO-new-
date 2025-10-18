@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="gradLeo" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#54d8ad" />
+      <stop offset="100%" stop-color="#30b37e" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#gradLeo)" rx="32" />
+  <circle cx="120" cy="92" r="50" fill="#f5fff9" opacity="0.92" />
+  <path d="M78 190c10-32 28-50 42-50s32 18 42 50" fill="#f5fff9" opacity="0.92" stroke="#ccf5e2" stroke-width="4" stroke-linecap="round" />
+  <path d="M90 212c16-12 48-12 60 0" fill="none" stroke="#b5edd4" stroke-width="6" stroke-linecap="round" />
+</svg>
