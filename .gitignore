@@ -1,0 +1,29 @@
+# Node
+node_modules/
+.npm-cache/
+package-lock.json
+
+# Vite
+.dist/
+dist/
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+
+# Playwright
+playwright-report/
+playwright/.cache/
+.test-results/
+
+# OS
+.DS_Store
+
+# Env
+.env
+.env.*
