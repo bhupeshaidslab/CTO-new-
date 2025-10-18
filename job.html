@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Details</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="page-header__inner">
+        <a class="back-link" href="./index.html">← Back to all roles</a>
+        <h1 id="job-title">Loading role…</h1>
+        <p id="job-summary" class="lead"></p>
+        <div class="job-hero__meta" role="list">
+          <span role="listitem" id="job-department" hidden></span>
+          <span role="listitem" id="job-location" hidden></span>
+          <span role="listitem" id="job-workplace" hidden></span>
+          <span role="listitem" id="job-experience" hidden></span>
+          <span role="listitem" id="job-posted" hidden></span>
+        </div>
+        <div class="job-hero__actions">
+          <a id="apply-cta" class="job-card__cta" href="#" target="_blank" rel="noreferrer" aria-disabled="true" tabindex="-1">Apply now</a>
+        </div>
+        <p id="apply-warning" class="apply-warning" hidden>Apply link unavailable. Please reach out to recruiting for next steps.</p>
+      </div>
+    </header>
+
+    <main class="layout layout--job">
+      <article id="job-content" class="job-detail" aria-live="polite" aria-busy="true">
+        <section>
+          <h2>About the role</h2>
+          <p id="job-description"></p>
+        </section>
+        <section>
+          <h2>Responsibilities</h2>
+          <ul id="job-responsibilities"></ul>
+        </section>
+        <section>
+          <h2>What we are looking for</h2>
+          <ul id="job-requirements"></ul>
+        </section>
+      </article>
+    </main>
+
+    <template id="list-item-template">
+      <li></li>
+    </template>
+
+    <script src="./js/job-detail.js" type="module"></script>
+  </body>
+</html>

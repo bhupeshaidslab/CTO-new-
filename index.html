@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Careers | Join Our Team</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="page-header__inner">
+        <h1>Join Our Team</h1>
+        <p class="lead">
+          We hire curious builders and thoughtful collaborators. Explore open roles and find the team where you can do your best work.
+        </p>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="filters" aria-labelledby="filter-heading">
+        <div class="filters__header">
+          <h2 id="filter-heading">Filter open roles</h2>
+          <p id="job-count" class="job-count" aria-live="polite"></p>
+        </div>
+        <div class="filters__search">
+          <label for="search">Search</label>
+          <input id="search" type="search" placeholder="Search by title, team, or keywords" autocomplete="off" />
+        </div>
+        <div class="filters__grid">
+          <div class="filters__field">
+            <label for="department">Department</label>
+            <select id="department">
+              <option value="all">All departments</option>
+            </select>
+          </div>
+          <div class="filters__field">
+            <label for="location">Location</label>
+            <select id="location">
+              <option value="all">Any location</option>
+            </select>
+          </div>
+          <div class="filters__field">
+            <label for="workplace">Workplace</label>
+            <select id="workplace">
+              <option value="all">Any workplace</option>
+              <option value="On-site">On-site</option>
+              <option value="Hybrid">Hybrid</option>
+              <option value="Remote">Remote</option>
+            </select>
+          </div>
+          <div class="filters__field">
+            <label for="experience">Experience level</label>
+            <select id="experience">
+              <option value="all">All levels</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section class="results" aria-live="polite" aria-busy="true">
+        <div id="results-container" class="results__list" role="list"></div>
+        <p id="empty-state" class="empty-state" hidden>No openings match your filters yet. Try broadening your search.</p>
+      </section>
+    </main>
+
+    <template id="job-card-template">
+      <article class="job-card" role="listitem">
+        <div class="job-card__header">
+          <h3 class="job-card__title"></h3>
+          <p class="job-card__summary"></p>
+        </div>
+        <dl class="job-card__meta">
+          <div>
+            <dt>Department</dt>
+            <dd class="job-card__department"></dd>
+          </div>
+          <div>
+            <dt>Location</dt>
+            <dd class="job-card__location"></dd>
+          </div>
+          <div>
+            <dt>Workplace</dt>
+            <dd class="job-card__workplace"></dd>
+          </div>
+          <div class="job-card__experience">
+            <dt>Experience</dt>
+            <dd class="job-card__experience-level"></dd>
+          </div>
+        </dl>
+        <ul class="job-card__tags" aria-label="Role tags"></ul>
+        <div class="job-card__actions">
+          <a class="job-card__cta" href="#">View role</a>
+        </div>
+      </article>
+    </template>
+
+    <script src="./js/listings.js" type="module"></script>
+  </body>
+</html>
