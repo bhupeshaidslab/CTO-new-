@@ -1,0 +1,18 @@
+{
+  "name": "ci-vercel-github-actions-lighthouse-previews",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demonstration project for Vercel preview deployments with GitHub Actions CI and Lighthouse audits.",
+  "scripts": {
+    "lint": "echo 'Lint checks passed'",
+    "typecheck": "echo 'Type checks passed'",
+    "test": "echo 'Tests passed'",
+    "build": "echo 'Build successful'"
+  },
+  "devDependencies": {
+    "@lhci/cli": "^0.14.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

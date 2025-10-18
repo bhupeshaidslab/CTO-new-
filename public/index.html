@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Preview Deployment Demo</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      body {
+        margin: 0;
+        display: grid;
+        min-height: 100vh;
+        place-items: center;
+        background: linear-gradient(145deg, rgba(59,130,246,0.15), rgba(236,72,153,0.15));
+      }
+      main {
+        max-width: 620px;
+        padding: 3rem;
+        border-radius: 1.5rem;
+        background: rgba(255, 255, 255, 0.7);
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        backdrop-filter: blur(18px);
+        text-align: center;
+      }
+      h1 {
+        font-size: clamp(2rem, 3vw, 3rem);
+        margin-bottom: 1rem;
+      }
+      p {
+        font-size: 1.05rem;
+        line-height: 1.7;
+        margin: 0 auto 1.75rem;
+        color: rgba(15, 23, 42, 0.8);
+      }
+      a.button {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 0.9rem 1.6rem;
+        border-radius: 999px;
+        color: white;
+        background: linear-gradient(135deg, #2563eb, #7c3aed);
+        text-decoration: none;
+        font-weight: 600;
+        transition: transform 150ms ease, box-shadow 150ms ease;
+        box-shadow: 0 10px 25px -10px rgba(59, 130, 246, 0.65);
+      }
+      a.button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 20px 30px -15px rgba(99, 102, 241, 0.8);
+      }
+      footer {
+        margin-top: 1.5rem;
+        font-size: 0.85rem;
+        color: rgba(15, 23, 42, 0.55);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Preview Automation in Action</h1>
+      <p>
+        This lightweight site exists to demonstrate how Vercel preview deployments, GitHub Actions quality gates,
+        and automated Lighthouse audits can work together to keep shipping fast and safe.
+      </p>
+      <a class="button" href="https://vercel.com" target="_blank" rel="noopener noreferrer">
+        Explore the full workflow
+        <span aria-hidden="true">→</span>
+      </a>
+      <footer>
+        Configured for branch <code>ci-vercel-github-actions-lighthouse-previews-env-docs-e01</code>.
+      </footer>
+    </main>
+  </body>
+</html>
