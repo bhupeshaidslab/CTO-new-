@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="gradJulian" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#66c7ff" />
+      <stop offset="100%" stop-color="#2d8df8" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#gradJulian)" rx="32" />
+  <circle cx="120" cy="90" r="52" fill="#f4fbff" opacity="0.92" />
+  <path d="M74 190c10-32 30-50 46-50s36 18 46 50" fill="#f4fbff" opacity="0.92" stroke="#d6ecff" stroke-width="4" stroke-linecap="round" />
+  <path d="M92 212c16-14 48-14 60 0" fill="none" stroke="#c0e1ff" stroke-width="6" stroke-linecap="round" />
+</svg>
