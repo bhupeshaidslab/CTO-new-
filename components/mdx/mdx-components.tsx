@@ -6,13 +6,14 @@ type MediaImageProps = ImageProps & {
   caption?: string;
 };
 
-const MediaImage = ({ caption, ...props }: MediaImageProps) => {
+const MediaImage = ({ caption, alt, ...props }: MediaImageProps) => {
   const { className, sizes, ...imageProps } = props;
 
   return (
     <figure className="media-image">
       <Image
         {...imageProps}
+        alt={alt ?? ""}
         className={className ? `${className} media-image__image` : "media-image__image"}
         sizes={sizes ?? "(max-width: 768px) 100vw, 960px"}
       />
