@@ -1,0 +1,8 @@
+{
+  "name": "careers-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "validate": "node scripts/validate-jobs.js"
+  }
+}

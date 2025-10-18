@@ -1,0 +1,77 @@
+[
+  {
+    "slug": "senior-frontend-engineer",
+    "title": "Senior Frontend Engineer",
+    "department": "Engineering",
+    "location": "New York, NY",
+    "workplace": "Hybrid",
+    "experienceLevel": "Senior",
+    "postedDate": "2024-09-18",
+    "summary": "Lead the development of accessible, performant web applications in close collaboration with product and design.",
+    "description": "You will partner with product and design to deliver delightful user experiences across our web products.",
+    "responsibilities": [
+      "Own front-of-the-frontend architecture across our web surfaces.",
+      "Collaborate with designers to translate accessible design systems into reusable components.",
+      "Mentor engineers and drive code review best practices.",
+      "Instrument product surfaces for observability and continuous improvement."
+    ],
+    "requirements": [
+      "7+ years shipping production web applications.",
+      "Expertise in modern JavaScript frameworks and tooling.",
+      "Experience leading cross-functional initiatives.",
+      "A deep appreciation for accessibility and inclusive design."
+    ],
+    "tags": ["JavaScript", "React", "UI", "Accessibility"],
+    "applyUrl": "https://jobs.example.com/senior-frontend-engineer/apply"
+  },
+  {
+    "slug": "product-design-manager",
+    "title": "Product Design Manager",
+    "department": "Design",
+    "location": "Remote - North America",
+    "workplace": "Remote",
+    "experienceLevel": "Manager",
+    "postedDate": "2024-08-28",
+    "summary": "Guide a multidisciplinary team shaping intuitive experiences across our product portfolio.",
+    "description": "You will manage and grow a team of product designers responsible for envisioning cohesive user journeys.",
+    "responsibilities": [
+      "Coach designers through discovery, prototyping, and delivery phases.",
+      "Collaborate with research and product to define roadmap priorities.",
+      "Champion inclusive design practices across the organization.",
+      "Partner with engineering leadership to ensure design quality in production."
+    ],
+    "requirements": [
+      "5+ years of design leadership experience.",
+      "Portfolio demonstrating shipped products across platforms.",
+      "Storytelling skills to align cross-functional stakeholders.",
+      "Comfort facilitating workshops and critiques."
+    ],
+    "tags": ["Leadership", "Design Systems", "User Research"],
+    "applyUrl": "https://jobs.example.com/product-design-manager/apply"
+  },
+  {
+    "slug": "security-analyst",
+    "title": "Security Analyst",
+    "department": "Information Security",
+    "location": "Austin, TX",
+    "workplace": "On-site",
+    "experienceLevel": "Mid",
+    "postedDate": "2024-10-04",
+    "summary": "Monitor, detect, and respond to threats across our infrastructure while evolving our security posture.",
+    "description": "You will strengthen the resilience of our infrastructure by partnering with platform engineering and compliance teams.",
+    "responsibilities": [
+      "Analyze security events and escalate incidents with clear recommendations.",
+      "Maintain threat detection tooling, runbooks, and response automation.",
+      "Perform vulnerability assessments across cloud and corporate environments.",
+      "Create security awareness materials and deliver internal trainings."
+    ],
+    "requirements": [
+      "3+ years in a security operations or incident response role.",
+      "Knowledge of SIEM tooling and threat intelligence workflows.",
+      "Experience collaborating with cross-functional partners.",
+      "Relevant security certifications (e.g., GCIH, CISSP) are a plus."
+    ],
+    "tags": ["Security", "Incident Response", "Cloud"],
+    "applyUrl": "https://jobs.example.com/security-analyst/apply"
+  }
+]
